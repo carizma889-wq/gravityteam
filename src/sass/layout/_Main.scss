@@ -1,0 +1,28 @@
+@use '../utils/variable' as *;
+@use '../utils/mixin'as *;
+
+.main{
+    margin:100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    .title{
+        color: $text_color;
+        font-size: 76px;
+    }
+    .title_sub{
+        color: $text_color;
+        font-size: 74px;
+    }
+    .details{
+        width: 740px;
+        text-align: center;
+        color: $paragraph_color;
+
+    }
+    .btns{
+        @include linearGradient(17px 27px 19px 28px,$text_color);
+    }
+}

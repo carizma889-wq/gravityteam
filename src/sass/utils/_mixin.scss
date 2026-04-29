@@ -1,0 +1,6 @@
+@mixin linearGradient($padding,$color){
+    background:linear-gradient(to top left,#665DCD,#5FA4E6,#D2AB67);
+    border: none;
+    padding: $padding;
+    color: $color;
+}

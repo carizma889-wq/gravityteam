@@ -1,0 +1,14 @@
+@use './utils/variable'as *;
+@use './layout/Header';
+@use './layout/Main';
+@use './layout/about';
+body{
+    background-color: $primary_color;
+    color: $text_color;
+    height: 100vh;
+
+}
+*{
+    padding: 0;
+    margin: 0;
+}
