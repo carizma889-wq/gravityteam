@@ -3,6 +3,7 @@ import Header from './components/Header'
 import { Container } from '@mui/material'
 import Main from './components/Main'
 import About from './components/About'
+import Crypto from './components/Crypto'
 function App() {
   return (
    <>
@@ -12,6 +13,7 @@ function App() {
      <Main/>
      <About/>
     </Container>
+     <Crypto/>
    </div>
    </>
   )

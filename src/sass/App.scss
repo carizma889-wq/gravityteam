@@ -2,6 +2,7 @@
 @use './layout/Header';
 @use './layout/Main';
 @use './layout/about';
+@use './layout/Crypto';
 body{
     background-color: $primary_color;
     color: $text_color;
