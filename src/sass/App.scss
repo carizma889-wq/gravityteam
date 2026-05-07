@@ -3,6 +3,7 @@
 @use './layout/Main';
 @use './layout/about';
 @use './layout/Crypto';
+@use './layout/footer';
 body{
     background-color: $primary_color;
     color: $text_color;
