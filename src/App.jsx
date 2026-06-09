@@ -8,11 +8,11 @@ import Footer from './components/Footer'
 function App() {
   return (
    <>
-   <div>
+   <div >
     <Header/>
     <Container fixed>
      <Main/>
-     <About/>
+     {/* <About/> */}
     </Container>
      <Crypto/>
      <Footer/>

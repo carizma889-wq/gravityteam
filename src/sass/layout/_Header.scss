@@ -1,11 +1,13 @@
 @use '../utils/variable'as *;
 .header{
-    margin: 0 30px; 
+    margin-bottom:100px ;
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-top: 20px;
     position: relative;
+    width: 100%;
+    
     .logo{
         img{
             width: 180px;
@@ -21,7 +23,7 @@
         top: 50%;
         left: 50%;
         transform: translate(-50%,-50%);
-        po
+        
         li{
             color: $text_color;
         }

@@ -1,10 +1,11 @@
 .header {
-  margin: 0 30px;
+  margin-bottom: 100px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-top: 20px;
   position: relative;
+  width: 100%;
 }
 .header .logo img {
   width: 180px;
@@ -20,7 +21,7 @@
   left: 50%;
   transform: translate(-50%, -50%);
 }
-.header ul po li {
+.header ul li {
   color: #FFFFFF;
 }
 .header div button {
@@ -35,18 +36,23 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  text-align: center;
   flex-direction: column;
   gap: 20px;
 }
 .main .title {
+  text-align: center;
+  margin: 0 auto;
   color: #FFFFFF;
   font-size: 76px;
 }
 .main .title_sub {
   color: #FFFFFF;
+  margin: 0 auto;
   font-size: 74px;
 }
 .main .details {
+  margin: 0 auto;
   width: 740px;
   text-align: center;
   color: #E5E5E5;
@@ -138,9 +144,9 @@
   align-items: center;
   flex-direction: column;
   position: relative;
-  overflow: hidden;
-  width: 100%;
   min-height: 100vh;
+  margin: 0 auto;
+  width: fit-content;
 }
 .section .title h1 {
   text-align: center;
@@ -166,37 +172,37 @@
   z-index: 0;
   pointer-events: none;
 }
-.section .textback {
+.section .textBack {
   position: relative;
   z-index: 2;
 }
-.section .textback .box_one {
+.section .textBack .box_one {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 92px;
 }
-.section .textback .box_one .text {
+.section .textBack .box_one .text {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
-.section .textback .box_one .text h1 {
+.section .textBack .box_one .text h1 {
   width: 404.12px;
   font-size: 36px;
   color: #FFFFFF;
 }
-.section .textback .box_one .text h2 {
+.section .textBack .box_one .text h2 {
   width: 392.09px;
   font-size: 20px;
   color: #FFFFFF;
 }
-.section .textback .box_one .text p {
+.section .textBack .box_one .text p {
   width: 396.4px;
   font-size: 20px;
   color: #E5E5E5;
 }
-.section .textback .box_one .text .more {
+.section .textBack .box_one .text .more {
   border: none;
   outline: none;
   background: none;
@@ -204,39 +210,39 @@
   color: #FFFFFF;
   text-decoration: underline;
 }
-.section .textback .box_one .text .more span {
+.section .textBack .box_one .text .more span {
   margin-left: 5px;
 }
-.section .textback .box_one .text .more span img {
+.section .textBack .box_one .text .more span img {
   color: white;
 }
-.section .textback .box_two {
+.section .textBack .box_two {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 42px;
 }
-.section .textback .box_two .text {
+.section .textBack .box_two .text {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
-.section .textback .box_two .text h1 {
+.section .textBack .box_two .text h1 {
   width: 404.12px;
   font-size: 36px;
   color: #FFFFFF;
 }
-.section .textback .box_two .text h2 {
+.section .textBack .box_two .text h2 {
   width: 392.09px;
   font-size: 20px;
   color: #FFFFFF;
 }
-.section .textback .box_two .text p {
+.section .textBack .box_two .text p {
   width: 396.4px;
   font-size: 20px;
   color: #E5E5E5;
 }
-.section .textback .box_two .text .more {
+.section .textBack .box_two .text .more {
   border: none;
   outline: none;
   background: none;
@@ -244,10 +250,10 @@
   color: #FFFFFF;
   text-decoration: underline;
 }
-.section .textback .box_two .text .more span {
+.section .textBack .box_two .text .more span {
   margin-left: 5px;
 }
-.section .textback .box_two .text .more span img {
+.section .textBack .box_two .text .more span img {
   color: white;
 }
 .section .Our-Partners .near1 {
@@ -272,7 +278,6 @@
   align-items: center;
   justify-content: center;
   gap: 141px;
-  overflow: hidden;
   position: relative;
 }
 .section .Our-Partners::before {
@@ -423,6 +428,26 @@
   color: #FFFFFF;
 }
 
+@media (min-width: 375px) and (max-width: 667px) {
+  .section .title h1 {
+    text-align: center;
+  }
+  .section .bg-blob {
+    flex-wrap: wrap;
+  }
+  .section .textBack .box_two {
+    flex-wrap: wrap;
+  }
+  .section .Our-Partners::before {
+    content: "";
+  }
+  .section .contact div::before {
+    content: "";
+  }
+  .section .contact div::after {
+    content: "";
+  }
+}
 .footer {
   background-color: #141619;
   border-top: 1px solid rgba(250, 250, 250, 0.493);

@@ -1,6 +1,4 @@
-import { Container } from "@mui/material"
 import EastIcon from '@mui/icons-material/East';
-import WestIcon from '@mui/icons-material/West';
 function Crypto() {
 return (
 <div className="section" >
@@ -9,7 +7,7 @@ return (
         <p>We are a global crypto liquidity provider and algorithmic market maker. We trade digital assets listed on Centralized Exchanges in over 15 countries worldwide.</p>
     </div>
    <div className="bg-blob"></div>
-    <div className="textback" >
+    <div className="textBack" >
        <div className="box_one">
          <div className="text">
         <h1>Market Making for Crypto Projects</h1>

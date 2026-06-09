@@ -6,17 +6,24 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
     flex-direction: column;
     gap: 20px;
     .title{
+        text-align: center;
+        
+        margin: 0 auto;
         color: $text_color;
         font-size: 76px;
     }
     .title_sub{
         color: $text_color;
+                margin: 0 auto;
+
         font-size: 74px;
     }
     .details{
+        margin: 0 auto;
         width: 740px;
         text-align: center;
         color: $paragraph_color;

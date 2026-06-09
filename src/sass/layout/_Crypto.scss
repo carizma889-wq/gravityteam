@@ -6,10 +6,9 @@
     align-items: center;
     flex-direction: column;
     position: relative;
-    overflow: hidden;
-
-    width: 100%;
     min-height: 100vh;
+    margin: 0 auto;
+    width: fit-content;
 
     .title{
         
@@ -34,13 +33,14 @@
     height: 1900px;
     background-image: url(/public/img/background-blob.png);
     background-repeat: no-repeat;
+
     background-size: contain;
 
     z-index: 0;
     pointer-events: none;
 
     }
-    .textback{
+    .textBack{
             position: relative;
     z-index: 2;
     .box_one{
@@ -151,7 +151,6 @@
         align-items: center;
         justify-content: center;
         gap: 141px;
-          overflow: hidden; // مهم
         position: relative;
         
         &::before{
@@ -267,7 +266,6 @@
         align-items: center;
         flex-direction: column;
           position: relative;
-            // overflow: hidden;
         
         h1{
             font-size: 56px;
@@ -306,4 +304,132 @@
         @include linearGradient(17px 27px 19px 28px,$text_color);
     }
     }
+}
+
+
+@media (min-width:375px) and (max-width:667px){
+    .section{
+
+    .title{
+        
+        h1{
+           text-align: center;
+        }
+        p{
+          
+        }
+    }
+    .bg-blob{
+        flex-wrap: wrap;
+    }
+    .textBack{
+
+    .box_one{
+
+        .text{
+
+            h1{
+
+            }
+            h2{
+
+            }
+            p{
+
+            }
+            .more{
+
+                span{
+                    img{
+                    }
+                }
+            }
+        }
+    }
+    .box_two{
+       flex-wrap: wrap;
+         .text{
+            
+            h1{
+
+            }
+            h2{
+
+            }
+            p{
+
+            }
+            .more{
+                span{
+                    img{
+                    }
+                }
+            }
+        }
+    }
+   
+    }
+    .Our-Partners{
+        .near1{
+        }
+        .near2{
+        }
+        .near3{
+        }
+
+        &::before{
+            content: '';
+        }
+    }
+    .company{
+        .title{
+        }
+        .details{
+        }
+        .icons{
+        }
+        .slice{
+        }
+        .end{
+        }
+        .end_logo{
+            p{
+            }
+            img{
+            }
+        }
+    }
+
+    .Team{
+        .background{
+            
+            h1{
+            }
+       }
+        .details{
+            p{
+            }
+            button{
+            }
+        }
+    }
+    .contact{
+        
+        h1{
+        }
+        p{
+        }
+        div{
+          
+            &::before{
+                content: '';
+            }
+            &::after{
+                content: '';
+            }
+        }
+        .btns{
+    }
+    }
+}
 }
