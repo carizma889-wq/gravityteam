@@ -12,7 +12,7 @@ function App() {
     <Header/>
     <Container fixed>
      <Main/>
-     {/* <About/> */}
+     <About/>
     </Container>
      <Crypto/>
      <Footer/>
